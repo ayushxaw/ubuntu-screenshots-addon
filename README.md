@@ -6,7 +6,7 @@ GNOME continues to handle ordinary captures: **Enter** takes a screenshot and **
 
 ## Requirements
 
-- Ubuntu with GNOME Shell 50, using a Wayland session
+- Ubuntu with GNOME Shell 50 or 51, using a Wayland session
 - Python 3 with GTK 4 introspection, included in the standard Ubuntu GNOME desktop
 - GNOME user extensions enabled
 
